@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURA X1 — Premium Wireless Headphones</title>
+  <meta name="description" content="Experience sound like never before. The AURA X1 delivers studio-grade audio, adaptive noise cancellation, and 60-hour battery life in a stunning design crafted for audiophiles." />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Google Fonts — Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="font-sans text-stone-900 bg-white antialiased">
+
+  <!-- ═══════════════════════════════════════════
+       NAVBAR
+       ═══════════════════════════════════════════ -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-transparent">
+    <nav class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 items-center justify-between">
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-2 text-xl font-bold tracking-tight text-white">
+          <svg class="h-7 w-7 text-amber-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+          <span>AURA<span class="text-amber-500">X1</span></span>
+        </a>
+
+        <!-- Desktop links -->
+        <ul class="hidden md:flex items-center gap-8">
+          <li><a href="#features" class="text-sm font-medium text-stone-300 hover:text-white transition-colors">Features</a></li>
+          <li><a href="#gallery" class="text-sm font-medium text-stone-300 hover:text-white transition-colors">Gallery</a></li>
+          <li><a href="#reviews" class="text-sm font-medium text-stone-300 hover:text-white transition-colors">Reviews</a></li>
+          <li><a href="#pricing" class="text-sm font-medium text-stone-300 hover:text-white transition-colors">Pricing</a></li>
+        </ul>
+
+        <!-- Desktop CTA -->
+        <div class="hidden md:block">
+          <a href="#pricing" class="inline-flex items-center justify-center bg-amber-500 hover:bg-amber-600 text-black font-semibold rounded-full px-5 py-2 text-sm transition-all hover:scale-105 shadow-lg shadow-amber-500/25">
+            Buy Now
+          </a>
+        </div>
+
+        <!-- Mobile hamburger -->
+        <button id="mobile-menu-btn" class="md:hidden p-2 rounded-md hover:bg-white/10 transition-colors text-white" aria-label="Open menu">
+          <svg id="menu-icon-open" class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+          <svg id="menu-icon-close" class="h-5 w-5 hidden" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" x2="6" y1="6" y2="18"/><line x1="6" x2="18" y1="6" y2="18"/></svg>
+        </button>
+      </div>
+
+      <!-- Mobile menu -->
+      <div id="mobile-menu" class="md:hidden hidden border-t border-stone-700 bg-stone-900/95 backdrop-blur-lg">
+        <ul class="flex flex-col py-4 px-2 gap-1">
+          <li><a href="#features" class="mobile-nav-link block px-4 py-2.5 text-sm font-medium text-stone-300 rounded-md hover:bg-stone-800 hover:text-white transition-colors">Features</a></li>
+          <li><a href="#gallery" class="mobile-nav-link block px-4 py-2.5 text-sm font-medium text-stone-300 rounded-md hover:bg-stone-800 hover:text-white transition-colors">Gallery</a></li>
+          <li><a href="#reviews" class="mobile-nav-link block px-4 py-2.5 text-sm font-medium text-stone-300 rounded-md hover:bg-stone-800 hover:text-white transition-colors">Reviews</a></li>
+          <li><a href="#pricing" class="mobile-nav-link block px-4 py-2.5 text-sm font-medium text-stone-300 rounded-md hover:bg-stone-800 hover:text-white transition-colors">Pricing</a></li>
+          <li class="pt-2 px-4">
+            <a href="#pricing" class="mobile-nav-link inline-flex w-full items-center justify-center bg-amber-500 hover:bg-amber-600 text-black font-semibold rounded-full py-2.5 text-sm transition-all">
+              Buy Now
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ═══════════════════════════════════════════
+         HERO SECTION
+         ═══════════════════════════════════════════ -->
+    <section class="relative min-h-screen flex items-center overflow-hidden bg-gradient-to-b from-stone-950 via-stone-900 to-stone-800">
+      <!-- Grid overlay -->
+      <div class="absolute inset-0 hero-grid opacity-50 pointer-events-none"></div>
+
+      <!-- Ambient glow -->
+      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-amber-500/10 rounded-full blur-[120px] pointer-events-none"></div>
+
+      <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-32 md:py-40">
+        <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+          <!-- Text -->
+          <div class="text-center lg:text-left order-2 lg:order-1">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-400 text-xs font-medium mb-6">
+              <span class="relative flex h-2 w-2">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2 w-2 bg-amber-500"></span>
+              </span>
+              New Release — Limited Edition
+            </div>
+
+            <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-[1.1]">
+              Sound<br>Beyond<br><span class="text-amber-500">Boundaries</span>
+            </h1>
+
+            <p class="mt-6 text-lg sm:text-xl text-stone-400 max-w-xl mx-auto lg:mx-0 leading-relaxed">
+              The AURA X1 delivers studio-grade audio, adaptive noise cancellation, and 60-hour battery life — all wrapped in a design that's as breathtaking as the sound it produces.
+            </p>
+
+            <div class="mt-8 flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start">
+              <a href="#pricing" class="inline-flex items-center justify-center bg-amber-500 hover:bg-amber-600 text-black font-bold rounded-full px-8 h-12 text-base transition-all hover:scale-105 shadow-lg shadow-amber-500/25 pulse-glow">
+                Buy Now — $299
+              </a>
+              <a href="#features" class="inline-flex items-center justify-center rounded-full px-8 h-12 text-base border border-stone-600 text-stone-300 hover:bg-stone-800 hover:text-white transition-all">
+                Learn More
+                <svg class="ml-1 h-4 w-4 animate-bounce" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </a>
+            </div>
+
+            <!-- Trust badges -->
+            <div class="mt-10 flex flex-wrap items-center gap-x-6 gap-y-2 justify-center lg:justify-start text-stone-500 text-sm">
+              <span class="flex items-center gap-1.5">
+                <svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18H3c-.6 0-1-.4-1-1V7c0-.6.4-1 1-1h2"/><path d="M18 6h2c.6 0 1 .4 1 1v10c0 .6-.4 1-1 1h-2"/><path d="M6 6h12v12H6z"/><path d="M9 6v12"/><path d="M15 6v12"/></svg>
+                Free Shipping
+              </span>
+              <span class="flex items-center gap-1.5">
+                <svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+                2-Year Warranty
+              </span>
+              <span class="flex items-center gap-1.5">
+                <svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+                30-Day Returns
+              </span>
+            </div>
+          </div>
+
+          <!-- Hero image -->
+          <div class="order-1 lg:order-2 flex justify-center group">
+            <div class="relative">
+              <div class="absolute -inset-4 bg-amber-500/20 rounded-3xl blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+              <img
+                src="product-images/hero-headphones.png"
+                alt="AURA X1 Premium Wireless Headphones — hero shot on dark background"
+                class="relative w-full max-w-md lg:max-w-lg rounded-2xl shadow-2xl transition-transform duration-500 group-hover:scale-[1.02]"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-stone-500">
+        <span class="text-xs tracking-widest uppercase">Scroll</span>
+        <div class="w-px h-8 bg-gradient-to-b from-stone-500 to-transparent"></div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         FEATURES & BENEFITS
+         ═══════════════════════════════════════════ -->
+    <section id="features" class="py-20 md:py-28 bg-white reveal-section">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+          <p class="text-sm font-semibold text-amber-500 tracking-widest uppercase mb-3">Why AURA X1</p>
+          <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight">Engineered for Excellence</h2>
+          <p class="mt-4 text-lg text-stone-500 leading-relaxed">
+            Every detail of the AURA X1 has been meticulously designed to deliver an unparalleled audio experience that adapts to your life.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Feature 1: Battery -->
+          <article class="feature-card group relative overflow-hidden rounded-xl border border-stone-200 bg-white p-6 transition-all duration-300 hover:border-amber-500/30 hover:shadow-lg hover:shadow-amber-500/5">
+            <div class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-amber-500/10 text-amber-500 transition-transform duration-300 group-hover:scale-110">
+              <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="10" x="2" y="7" rx="2" ry="2"/><line x1="22" x2="22" y1="11" y2="13"/></svg>
+            </div>
+            <h3 class="text-lg font-semibold mb-2">60-Hour Battery</h3>
+            <p class="text-sm text-stone-500 leading-relaxed">
+              Marathon listening sessions without a single recharge. Our proprietary power-management chip ensures up to 60 hours of continuous playback on a single charge, so your music never stops — whether you're on a transatlantic flight or a week-long road trip.
+            </p>
+          </article>
+
+          <!-- Feature 2: Noise Cancellation -->
+          <article class="feature-card group relative overflow-hidden rounded-xl border border-stone-200 bg-white p-6 transition-all duration-300 hover:border-amber-500/30 hover:shadow-lg hover:shadow-amber-500/5">
+            <div class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-amber-500/10 text-amber-500 transition-transform duration-300 group-hover:scale-110">
+              <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+            </div>
+            <h3 class="text-lg font-semibold mb-2">Adaptive Noise Cancellation</h3>
+            <p class="text-sm text-stone-500 leading-relaxed">
+              Intelligent ANC that reads your environment and adjusts in real time. Whether you're in a bustling café or a quiet library, the AURA X1 creates the perfect sonic cocoon — blocking unwanted noise while keeping you aware when it matters.
+            </p>
+          </article>
+
+          <!-- Feature 3: Studio-Grade Audio -->
+          <article class="feature-card group relative overflow-hidden rounded-xl border border-stone-200 bg-white p-6 transition-all duration-300 hover:border-amber-500/30 hover:shadow-lg hover:shadow-amber-500/5">
+            <div class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-amber-500/10 text-amber-500 transition-transform duration-300 group-hover:scale-110">
+              <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+            </div>
+            <h3 class="text-lg font-semibold mb-2">Studio-Grade Audio</h3>
+            <p class="text-sm text-stone-500 leading-relaxed">
+              Custom 50mm titanium-coated drivers deliver an expansive soundstage with crystal clarity, deep bass, and pristine highs. Tuned in collaboration with Grammy-winning sound engineers for an authentic listening experience.
+            </p>
+          </article>
+
+          <!-- Feature 4: Connectivity -->
+          <article class="feature-card group relative overflow-hidden rounded-xl border border-stone-200 bg-white p-6 transition-all duration-300 hover:border-amber-500/30 hover:shadow-lg hover:shadow-amber-500/5">
+            <div class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-amber-500/10 text-amber-500 transition-transform duration-300 group-hover:scale-110">
+              <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" x2="12.01" y1="20" y2="20"/></svg>
+            </div>
+            <h3 class="text-lg font-semibold mb-2">Seamless Connectivity</h3>
+            <p class="text-sm text-stone-500 leading-relaxed">
+              Bluetooth 5.3 with multipoint pairing lets you connect to two devices simultaneously. Switch from your laptop's video call to your phone's playlist without missing a beat — zero latency, zero hassle.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         PRODUCT IMAGE GALLERY
+         ═══════════════════════════════════════════ -->
+    <section id="gallery" class="py-20 md:py-28 bg-stone-50 reveal-section">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+          <p class="text-sm font-semibold text-amber-500 tracking-widest uppercase mb-3">Gallery</p>
+          <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight">Every Angle, Stunning</h2>
+          <p class="mt-4 text-lg text-stone-500 leading-relaxed">
+            Explore the AURA X1 from every perspective. Crafted with premium materials and an eye for detail that demands attention.
+          </p>
+        </div>
+
+        <div class="max-w-3xl mx-auto">
+          <!-- Main image -->
+          <div class="relative aspect-[4/3] rounded-2xl overflow-hidden bg-stone-100 mb-4 shadow-xl">
+            <img
+              id="gallery-main"
+              src="product-images/hero-headphones.png"
+              alt="AURA X1 Premium Wireless Headphones — hero shot"
+              class="w-full h-full object-cover transition-opacity duration-500"
+            />
+          </div>
+
+          <!-- Thumbnails -->
+          <div class="grid grid-cols-4 gap-3">
+            <button
+              class="gallery-thumb active relative aspect-square rounded-xl overflow-hidden border-2 border-amber-500 shadow-md shadow-amber-500/20 scale-[1.02] transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:ring-offset-2"
+              data-src="product-images/hero-headphones.png"
+              data-alt="AURA X1 hero shot on dark background"
+              aria-label="View hero shot"
+            >
+              <img src="product-images/hero-headphones.png" alt="AURA X1 hero thumbnail" class="w-full h-full object-cover" />
+            </button>
+            <button
+              class="gallery-thumb relative aspect-square rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 hover:border-stone-300 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:ring-offset-2"
+              data-src="product-images/gallery-1.png"
+              data-alt="AURA X1 side view on white marble"
+              aria-label="View side view"
+            >
+              <img src="product-images/gallery-1.png" alt="AURA X1 side thumbnail" class="w-full h-full object-cover" />
+            </button>
+            <button
+              class="gallery-thumb relative aspect-square rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 hover:border-stone-300 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:ring-offset-2"
+              data-src="product-images/gallery-2.png"
+              data-alt="AURA X1 top-down view on dark velvet"
+              aria-label="View top-down shot"
+            >
+              <img src="product-images/gallery-2.png" alt="AURA X1 top thumbnail" class="w-full h-full object-cover" />
+            </button>
+            <button
+              class="gallery-thumb relative aspect-square rounded-xl overflow-hidden border-2 border-transparent opacity-70 hover:opacity-100 hover:border-stone-300 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:ring-offset-2"
+              data-src="product-images/gallery-3.png"
+              data-alt="AURA X1 with leather case on wooden desk"
+              aria-label="View lifestyle shot"
+            >
+              <img src="product-images/gallery-3.png" alt="AURA X1 case thumbnail" class="w-full h-full object-cover" />
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         TESTIMONIALS / SOCIAL PROOF
+         ═══════════════════════════════════════════ -->
+    <section id="reviews" class="py-20 md:py-28 bg-white reveal-section">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+          <p class="text-sm font-semibold text-amber-500 tracking-widest uppercase mb-3">Testimonials</p>
+          <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight">Loved by Thousands</h2>
+          <p class="mt-4 text-lg text-stone-500 leading-relaxed">
+            Don't just take our word for it. Here's what our community has to say about the AURA X1 experience.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Review 1 -->
+          <article class="review-card group rounded-xl border border-stone-200 bg-white p-6 transition-all duration-300 hover:border-amber-500/30 hover:shadow-lg hover:shadow-amber-500/5">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="flex h-12 w-12 items-center justify-center rounded-full bg-amber-500/10 text-amber-600 font-bold text-sm shrink-0">SC</div>
+              <div class="min-w-0">
+                <h3 class="text-base font-semibold">Awais kameer</h3>
+                <p class="text-xs text-stone-500">Music Producer</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-0.5 mb-3">
+              <svg class="h-4 w-4 fill-amber-500 text-amber-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg class="h-4 w-4 fill-amber-500 text-amber-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg class="h-4 w-4 fill-amber-500 text-amber-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg class="h-4 w-4 fill-amber-500 text-amber-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg class="h-4 w-4 fill-amber-500 text-amber-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="text-sm text-stone-500 leading-relaxed">
+              "The AURA X1 redefined my mixing workflow. The soundstage is incredibly detailed — I can hear nuances I've been missing for years with other headphones. The ANC is a game-changer in the studio when I need total isolation."
+            </p>
+          </article>
+
+          <!-- Review 2 -->
+          <article class="review-card group rounded-xl border border-stone-200 bg-white p-6 transition-all duration-300 hover:border-amber-500/30 hover:shadow-lg hover:shadow-amber-500/5">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="flex h-12 w-12 items-center justify-center rounded-full bg-amber-500/10 text-amber-600 font-bold text-sm shrink-0">MR</div>
+              <div class="min-w-0">
+                <h3 class="text-base font-semibold">Hanzala iftikhar</h3>
+                <p class="text-xs text-stone-500">Frequent Traveler</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-0.5 mb-3">
+              <svg class="h-4 w-4 fill-amber-500 text-amber-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg class="h-4 w-4 fill-amber-500 text-amber-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg class="h-4 w-4 fill-amber-500 text-amber-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg class="h-4 w-4 fill-amber-500 text-amber-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg class="h-4 w-4 fill-amber-500 text-amber-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="text-sm text-stone-500 leading-relaxed">
+              "I've flown over 200,000 miles with these headphones and the battery life is unreal. I never worry about charging mid-trip anymore. The noise cancellation on long-haul flights is absolutely life-changing — total peace."
+            </p>
+          </article>
+
+          <!-- Review 3 -->
+          <article class="review-card group rounded-xl border border-stone-200 bg-white p-6 transition-all duration-300 hover:border-amber-500/30 hover:shadow-lg hover:shadow-amber-500/5">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="flex h-12 w-12 items-center justify-center rounded-full bg-amber-500/10 text-amber-600 font-bold text-sm shrink-0">AT</div>
+              <div class="min-w-0">
+                <h3 class="text-base font-semibold">Fatima</h3>
+                <p class="text-xs text-stone-500">Podcast Host</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-0.5 mb-3">
+              <svg class="h-4 w-4 fill-amber-500 text-amber-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg class="h-4 w-4 fill-amber-500 text-amber-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg class="h-4 w-4 fill-amber-500 text-amber-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg class="h-4 w-4 fill-amber-500 text-amber-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg class="h-4 w-4 fill-stone-200 text-stone-200" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="text-sm text-stone-500 leading-relaxed">
+              "Crystal-clear audio and the multipoint connection is a lifesaver. I switch between my recording setup and phone calls seamlessly. Comfortable enough for 8-hour recording sessions without any ear fatigue."
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         PRICING & ADD TO CART
+         ═══════════════════════════════════════════ -->
+    <section id="pricing" class="py-20 md:py-28 bg-stone-50 reveal-section">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto">
+          <div class="grid md:grid-cols-2 gap-8 items-center">
+            <!-- Product image -->
+            <div class="relative group flex justify-center">
+              <div class="absolute -inset-4 bg-amber-500/10 rounded-3xl blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+              <img
+                src="product-images/gallery-1.png"
+                alt="AURA X1 side view for pricing section"
+                class="relative w-full max-w-sm rounded-2xl shadow-xl transition-transform duration-500 group-hover:scale-[1.02]"
+              />
+            </div>
+
+            <!-- Pricing details -->
+            <div>
+              <p class="text-sm font-semibold text-amber-500 tracking-widest uppercase mb-2">Order Now</p>
+              <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">AURA X1</h2>
+              <p class="mt-2 text-stone-500 leading-relaxed">
+                Premium wireless headphones with studio-grade sound, adaptive ANC, and 60-hour battery life. Free shipping worldwide.
+              </p>
+
+              <!-- Price -->
+              <div class="mt-6 flex items-baseline gap-3">
+                <span class="text-4xl font-bold text-stone-900">$299</span>
+                <span class="text-lg text-stone-400 line-through">$399</span>
+                <span class="inline-flex items-center rounded-full bg-emerald-500/10 px-2.5 py-0.5 text-xs font-medium text-emerald-600">Save $100</span>
+              </div>
+
+              <!-- Quantity selector -->
+              <div class="mt-6 flex items-center gap-4">
+                <span class="text-sm font-medium text-stone-500">Quantity</span>
+                <div class="flex items-center border border-stone-200 rounded-lg overflow-hidden">
+                  <button id="qty-decrease" class="h-10 w-10 flex items-center justify-center text-stone-500 hover:bg-stone-100 transition-colors" aria-label="Decrease quantity">−</button>
+                  <span id="qty-display" class="h-10 w-10 flex items-center justify-center text-sm font-medium border-x border-stone-200">1</span>
+                  <button id="qty-increase" class="h-10 w-10 flex items-center justify-center text-stone-500 hover:bg-stone-100 transition-colors" aria-label="Increase quantity">+</button>
+                </div>
+              </div>
+
+              <!-- Add to Cart -->
+              <button
+                id="add-to-cart-btn"
+                class="mt-6 w-full inline-flex items-center justify-center bg-amber-500 hover:bg-amber-600 text-black font-bold rounded-full h-12 text-base transition-all hover:scale-[1.02] shadow-lg shadow-amber-500/25 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:ring-offset-2"
+              >
+                <svg class="mr-2 h-5 w-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+                Add to Cart — $<span id="cart-total">299</span>
+              </button>
+
+              <!-- Benefits list -->
+              <ul class="mt-6 space-y-3 text-sm text-stone-500">
+                <li class="flex items-center gap-2">
+                  <svg class="h-4 w-4 text-emerald-500 shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                  Free worldwide shipping
+                </li>
+                <li class="flex items-center gap-2">
+                  <svg class="h-4 w-4 text-emerald-500 shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                  30-day money-back guarantee
+                </li>
+                <li class="flex items-center gap-2">
+                  <svg class="h-4 w-4 text-emerald-500 shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                  2-year extended warranty
+                </li>
+                <li class="flex items-center gap-2">
+                  <svg class="h-4 w-4 text-emerald-500 shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                  Premium carrying case included
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════════ -->
+  <footer class="bg-stone-950 text-stone-400">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-10 md:gap-8">
+        <!-- Brand column -->
+        <div class="md:col-span-1">
+          <a href="#" class="flex items-center gap-2 text-xl font-bold tracking-tight text-white">
+            <svg class="h-6 w-6 text-amber-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+            <span>AURA<span class="text-amber-500">X1</span></span>
+          </a>
+          <p class="mt-4 text-sm leading-relaxed max-w-xs">
+            Premium wireless headphones designed for those who refuse to compromise on sound quality or style.
+          </p>
+          <!-- Social icons -->
+          <div class="mt-6 flex items-center gap-3">
+            <a href="#" aria-label="Twitter" class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-stone-800 text-stone-400 transition-all hover:border-amber-500 hover:text-amber-500 hover:scale-110">
+              <svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram" class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-stone-800 text-stone-400 transition-all hover:border-amber-500 hover:text-amber-500 hover:scale-110">
+              <svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            </a>
+            <a href="#" aria-label="YouTube" class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-stone-800 text-stone-400 transition-all hover:border-amber-500 hover:text-amber-500 hover:scale-110">
+              <svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook" class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-stone-800 text-stone-400 transition-all hover:border-amber-500 hover:text-amber-500 hover:scale-110">
+              <svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Product links -->
+        <div>
+          <h3 class="text-sm font-semibold text-white mb-4">Product</h3>
+          <ul class="space-y-2.5">
+            <li><a href="#features" class="text-sm transition-colors hover:text-amber-500">Features</a></li>
+            <li><a href="#" class="text-sm transition-colors hover:text-amber-500">Specifications</a></li>
+            <li><a href="#gallery" class="text-sm transition-colors hover:text-amber-500">Gallery</a></li>
+            <li><a href="#pricing" class="text-sm transition-colors hover:text-amber-500">Pricing</a></li>
+          </ul>
+        </div>
+
+        <!-- Support links -->
+        <div>
+          <h3 class="text-sm font-semibold text-white mb-4">Support</h3>
+          <ul class="space-y-2.5">
+            <li><a href="#" class="text-sm transition-colors hover:text-amber-500">Help Center</a></li>
+            <li><a href="#" class="text-sm transition-colors hover:text-amber-500">Contact Us</a></li>
+            <li><a href="#" class="text-sm transition-colors hover:text-amber-500">Warranty</a></li>
+            <li><a href="#" class="text-sm transition-colors hover:text-amber-500">Returns</a></li>
+          </ul>
+        </div>
+
+        <!-- Company links -->
+        <div>
+          <h3 class="text-sm font-semibold text-white mb-4">Company</h3>
+          <ul class="space-y-2.5">
+            <li><a href="#" class="text-sm transition-colors hover:text-amber-500">About</a></li>
+            <li><a href="#" class="text-sm transition-colors hover:text-amber-500">Careers</a></li>
+            <li><a href="#" class="text-sm transition-colors hover:text-amber-500">Press</a></li>
+            <li><a href="#" class="text-sm transition-colors hover:text-amber-500">Blog</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="mt-12 pt-8 border-t border-stone-800 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-xs text-stone-500">&copy; 2026 AURA Audio. All rights reserved.</p>
+        <div class="flex items-center gap-6 text-xs text-stone-500">
+          <a href="#" class="hover:text-stone-300 transition-colors">Privacy Policy</a>
+          <a href="#" class="hover:text-stone-300 transition-colors">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notification container -->
+  <div id="toast-container" class="fixed bottom-6 right-6 z-[100] flex flex-col gap-3 pointer-events-none"></div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
